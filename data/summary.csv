@@ -1,2 +1,2 @@
 observed_at,site_domain,min_store_count,max_spread_ratio_guard,analyzed_product_count,excluded_outlier_count,products_with_spread_count,products_with_spread_share_pct,distinct_merchant_count,distinct_brand_count,average_spread_pct,median_spread_pct,average_savings_usd,median_savings_usd
-2026-11-26T23:20:00.266Z,chexlow,3,4,1732,12,1668,96.3,29,273,23.6,22.3,146.46,71.06
+2026-11-30T17:50:00.206Z,chexlow,3,4,1551,10,1502,96.8,27,257,23.8,22.2,151.72,79.01

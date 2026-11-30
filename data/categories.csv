@@ -1,11 +1,11 @@
 slug,name,product_count,average_spread_pct,median_spread_pct,average_savings_usd,median_savings_usd
-womens-clothing,Women's Clothing,315,24.9,22.3,194.44,105.34
-handbags,Handbags,208,25.6,24.5,286.89,181.96
-mens-clothing,Men's Clothing,193,27,28.3,268.82,112.58
-fashion,Fashion,180,24.8,24.1,141.82,87.27
-womens-shoes,Women's Shoes,177,25.1,22.9,138.28,103.6
-mens-shoes,Men's Shoes,103,27.3,26.9,112.19,78.77
-fragrances,Fragrances,59,32.8,33.3,81.35,53.35
-skincare,Skincare,50,11.7,3.4,13.34,2.54
-moisturizers,Moisturizers,49,7.9,3.4,9.77,2.89
-hair-styling,Hair Styling,28,20.2,13.5,9.04,6.5
+womens-clothing,Women's Clothing,310,25.5,22.2,205.32,109.04
+handbags,Handbags,185,25.3,25.1,284.26,168.35
+mens-clothing,Men's Clothing,174,26.6,25.5,259.23,109.63
+fashion,Fashion,160,24.3,22.2,157.79,98.13
+womens-shoes,Women's Shoes,154,24.7,22.4,143.84,111.26
+mens-shoes,Men's Shoes,82,26.2,25.2,110.41,74.85
+fragrances,Fragrances,55,32.9,29.9,83.32,53.98
+moisturizers,Moisturizers,45,8.3,3.5,10.59,3.28
+skincare,Skincare,44,13,3.6,14.8,2.77
+hair-styling,Hair Styling,27,22.7,13.8,10.14,7.08

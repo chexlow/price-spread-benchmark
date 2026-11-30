@@ -1,0 +1,330 @@
+{
+  "summary": {
+    "observedAt": "2026-11-30T17:50:00.206Z",
+    "siteDomain": "chexlow",
+    "minStoreCount": 3,
+    "maxSpreadRatioGuard": 4,
+    "analyzedProductCount": 1551,
+    "excludedOutlierCount": 10,
+    "productsWithSpreadCount": 1502,
+    "productsWithSpreadSharePct": 96.8,
+    "distinctMerchantCount": 27,
+    "distinctBrandCount": 257,
+    "averageSpreadPct": 23.8,
+    "medianSpreadPct": 22.2,
+    "averageSavingsUsd": 151.72,
+    "medianSavingsUsd": 79.01
+  },
+  "categories": [
+    {
+      "slug": "womens-clothing",
+      "name": "Women's Clothing",
+      "productCount": 310,
+      "averageSpreadPct": 25.5,
+      "medianSpreadPct": 22.2,
+      "averageSavingsUsd": 205.32,
+      "medianSavingsUsd": 109.04
+    },
+    {
+      "slug": "handbags",
+      "name": "Handbags",
+      "productCount": 185,
+      "averageSpreadPct": 25.3,
+      "medianSpreadPct": 25.1,
+      "averageSavingsUsd": 284.26,
+      "medianSavingsUsd": 168.35
+    },
+    {
+      "slug": "mens-clothing",
+      "name": "Men's Clothing",
+      "productCount": 174,
+      "averageSpreadPct": 26.6,
+      "medianSpreadPct": 25.5,
+      "averageSavingsUsd": 259.23,
+      "medianSavingsUsd": 109.63
+    },
+    {
+      "slug": "fashion",
+      "name": "Fashion",
+      "productCount": 160,
+      "averageSpreadPct": 24.3,
+      "medianSpreadPct": 22.2,
+      "averageSavingsUsd": 157.79,
+      "medianSavingsUsd": 98.13
+    },
+    {
+      "slug": "womens-shoes",
+      "name": "Women's Shoes",
+      "productCount": 154,
+      "averageSpreadPct": 24.7,
+      "medianSpreadPct": 22.4,
+      "averageSavingsUsd": 143.84,
+      "medianSavingsUsd": 111.26
+    },
+    {
+      "slug": "mens-shoes",
+      "name": "Men's Shoes",
+      "productCount": 82,
+      "averageSpreadPct": 26.2,
+      "medianSpreadPct": 25.2,
+      "averageSavingsUsd": 110.41,
+      "medianSavingsUsd": 74.85
+    },
+    {
+      "slug": "fragrances",
+      "name": "Fragrances",
+      "productCount": 55,
+      "averageSpreadPct": 32.9,
+      "medianSpreadPct": 29.9,
+      "averageSavingsUsd": 83.32,
+      "medianSavingsUsd": 53.98
+    },
+    {
+      "slug": "moisturizers",
+      "name": "Moisturizers",
+      "productCount": 45,
+      "averageSpreadPct": 8.3,
+      "medianSpreadPct": 3.5,
+      "averageSavingsUsd": 10.59,
+      "medianSavingsUsd": 3.28
+    },
+    {
+      "slug": "skincare",
+      "name": "Skincare",
+      "productCount": 44,
+      "averageSpreadPct": 13,
+      "medianSpreadPct": 3.6,
+      "averageSavingsUsd": 14.8,
+      "medianSavingsUsd": 2.77
+    },
+    {
+      "slug": "hair-styling",
+      "name": "Hair Styling",
+      "productCount": 27,
+      "averageSpreadPct": 22.7,
+      "medianSpreadPct": 13.8,
+      "averageSavingsUsd": 10.14,
+      "medianSavingsUsd": 7.08
+    }
+  ],
+  "brands": [
+    {
+      "slug": "pinko",
+      "name": "Pinko",
+      "productCount": 99,
+      "averageSpreadPct": 25.1,
+      "medianSpreadPct": 24.9,
+      "averageSavingsUsd": 101.33
+    },
+    {
+      "slug": "adidas",
+      "name": "Adidas",
+      "productCount": 53,
+      "averageSpreadPct": 32.7,
+      "medianSpreadPct": 30,
+      "averageSavingsUsd": 25.14
+    },
+    {
+      "slug": "golden-goose",
+      "name": "Golden Goose",
+      "productCount": 45,
+      "averageSpreadPct": 24,
+      "medianSpreadPct": 21.4,
+      "averageSavingsUsd": 168.19
+    },
+    {
+      "slug": "dolce-gabbana",
+      "name": "Dolce & Gabbana",
+      "productCount": 44,
+      "averageSpreadPct": 30,
+      "medianSpreadPct": 29.4,
+      "averageSavingsUsd": 385
+    },
+    {
+      "slug": "nike",
+      "name": "Nike",
+      "productCount": 44,
+      "averageSpreadPct": 18.5,
+      "medianSpreadPct": 21.2,
+      "averageSavingsUsd": 23.91
+    },
+    {
+      "slug": "brunello-cucinelli",
+      "name": "Brunello Cucinelli",
+      "productCount": 33,
+      "averageSpreadPct": 24.9,
+      "medianSpreadPct": 31.3,
+      "averageSavingsUsd": 865.23
+    },
+    {
+      "slug": "diesel",
+      "name": "Diesel",
+      "productCount": 28,
+      "averageSpreadPct": 41.3,
+      "medianSpreadPct": 41.3,
+      "averageSavingsUsd": 240.94
+    },
+    {
+      "slug": "oribe",
+      "name": "Oribe",
+      "productCount": 26,
+      "averageSpreadPct": 12.5,
+      "medianSpreadPct": 6.8,
+      "averageSavingsUsd": 11.85
+    },
+    {
+      "slug": "autry",
+      "name": "Autry",
+      "productCount": 25,
+      "averageSpreadPct": 23.9,
+      "medianSpreadPct": 24,
+      "averageSavingsUsd": 56.8
+    },
+    {
+      "slug": "gucci",
+      "name": "Gucci",
+      "productCount": 23,
+      "averageSpreadPct": 26.2,
+      "medianSpreadPct": 31,
+      "averageSavingsUsd": 347.54
+    },
+    {
+      "slug": "marc-jacobs",
+      "name": "Marc Jacobs",
+      "productCount": 23,
+      "averageSpreadPct": 22.8,
+      "medianSpreadPct": 21.2,
+      "averageSavingsUsd": 114.8
+    },
+    {
+      "slug": "isabel-marant",
+      "name": "Isabel Marant",
+      "productCount": 23,
+      "averageSpreadPct": 15.9,
+      "medianSpreadPct": 16.2,
+      "averageSavingsUsd": 117.36
+    }
+  ],
+  "featuredExamples": [
+    {
+      "slug": "versace-versace-pour-homme-dylan-blue-eau-de-toilette-34-oz-w1b",
+      "categorySlug": "fragrances",
+      "categoryName": "Fragrances",
+      "name": "Versace Pour Dylan Blue Eau de Toilette",
+      "brandName": "Versace",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/95ba3c9c-b9e1-41dd-b4c0-fb2b90bb043e.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 54.98,
+      "highestStorePriceUsd": 124.42,
+      "savingsUsd": 69.44,
+      "spreadPct": 55.8,
+      "lowestMerchantName": "Sam's Club",
+      "highestMerchantName": "Bloomingdales Australia"
+    },
+    {
+      "slug": "pinko-pinko-sac-love-classic-puff-classic-hx5",
+      "categorySlug": "handbags",
+      "categoryName": "Handbags",
+      "name": "Pinko Love Classic Puff Classic Bag",
+      "brandName": "Pinko",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/06/bb091489-c3bd-4e16-81cf-2d77223f40f0.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 242.98,
+      "highestStorePriceUsd": 548.46,
+      "savingsUsd": 305.48,
+      "spreadPct": 55.7,
+      "lowestMerchantName": "Giglio.com",
+      "highestMerchantName": "Bloomingdales Australia"
+    },
+    {
+      "slug": "ugg-ugg-tasman-ii-women-s-suede-slippers-7bp",
+      "categorySlug": "womens-shoes",
+      "categoryName": "Women's Shoes",
+      "name": "UGG Shoes Brown",
+      "brandName": "Ugg",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/bda29a61-e84e-4277-ba15-8244e8b8ccda.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 114.75,
+      "highestStorePriceUsd": 208.8,
+      "savingsUsd": 94.05,
+      "spreadPct": 45,
+      "lowestMerchantName": "Leam",
+      "highestMerchantName": "Drestige US"
+    },
+    {
+      "slug": "asics-asics-gel-cumulus-16-sneakers-u9a",
+      "categorySlug": "mens-shoes",
+      "categoryName": "Men's Shoes",
+      "name": "Asics Gel-Cumulus 16 Sneakers",
+      "brandName": "Asics",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/f3d6703d-94ba-4de4-952d-c3bd81fa51d3.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 80,
+      "highestStorePriceUsd": 139.99,
+      "savingsUsd": 59.99,
+      "spreadPct": 42.9,
+      "lowestMerchantName": "Finish Line",
+      "highestMerchantName": "Zulily"
+    },
+    {
+      "slug": "autry-medalist-low-sneakers-79g",
+      "categorySlug": "mens-shoes",
+      "categoryName": "Men's Shoes",
+      "name": "Autry Autrey Medalist Low Sneakers",
+      "brandName": "Autry",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/06/c63e486a-d21e-4c20-93b7-ce167e270a8e.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 143.44,
+      "highestStorePriceUsd": 238.4,
+      "savingsUsd": 94.96,
+      "spreadPct": 39.8,
+      "lowestMerchantName": "Leam",
+      "highestMerchantName": "Drestige US"
+    },
+    {
+      "slug": "golden-goose-golden-goose-baskets-ballstar-yli",
+      "categorySlug": "womens-shoes",
+      "categoryName": "Women's Shoes",
+      "name": "Golden Goose Ball Star Leather and Glitter Fabric Sneakers with Used Effect",
+      "brandName": "Golden Goose",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/af82f886-1df4-4c98-9852-71fae437ec3d.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 450.82,
+      "highestStorePriceUsd": 700.77,
+      "savingsUsd": 249.95,
+      "spreadPct": 35.7,
+      "lowestMerchantName": "Leam",
+      "highestMerchantName": "Giglio.com"
+    },
+    {
+      "slug": "split-019d81bd-99000654-1776097790422",
+      "categorySlug": "fashion",
+      "categoryName": "Fashion",
+      "name": "New Balance 9060 Sneakers in Nubuck and Mesh",
+      "brandName": "New Balance",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/06/52ac1b55-975a-4ff1-8d7e-759d0d04b97d.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 155.5,
+      "highestStorePriceUsd": 238,
+      "savingsUsd": 82.5,
+      "spreadPct": 34.7,
+      "lowestMerchantName": "Bloomingdales Australia",
+      "highestMerchantName": "Rboutique"
+    },
+    {
+      "slug": "stella-mccartney-stella-mccartney-silver-falabella-tiny-bag-polyester-shoulder-women-3kl",
+      "categorySlug": "handbags",
+      "categoryName": "Handbags",
+      "name": "Stella McCartney Embellished Shaggy Deer Micro Falabella Handbag Black",
+      "brandName": "Stella Mccartney",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/06/63ca5329-73f0-46ee-8fe9-cf9b18c88a92.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 820.64,
+      "highestStorePriceUsd": 1247,
+      "savingsUsd": 426.36,
+      "spreadPct": 34.2,
+      "lowestMerchantName": "Giglio.com",
+      "highestMerchantName": "Rboutique"
+    }
+  ]
+}
