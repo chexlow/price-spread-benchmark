@@ -1,13 +1,13 @@
 slug,name,product_count,average_spread_pct,median_spread_pct,average_savings_usd
-pinko,Pinko,99,25.1,24.9,101.33
-adidas,Adidas,53,32.7,30,25.14
-golden-goose,Golden Goose,45,24,21.4,168.19
-dolce-gabbana,Dolce & Gabbana,44,30,29.4,385
-nike,Nike,44,18.5,21.2,23.91
-brunello-cucinelli,Brunello Cucinelli,33,24.9,31.3,865.23
-diesel,Diesel,28,41.3,41.3,240.94
-oribe,Oribe,26,12.5,6.8,11.85
-autry,Autry,25,23.9,24,56.8
-gucci,Gucci,23,26.2,31,347.54
-marc-jacobs,Marc Jacobs,23,22.8,21.2,114.8
-isabel-marant,Isabel Marant,23,15.9,16.2,117.36
+pinko,Pinko,98,22.4,16.6,99.75
+adidas,Adidas,47,32.1,29.2,22.63
+nike,Nike,39,19.5,20.2,25.04
+golden-goose,Golden Goose,38,32.2,28.8,281.41
+dolce-gabbana,Dolce & Gabbana,36,36.1,41.1,523.16
+diesel,Diesel,34,31.7,29.3,180.48
+brunello-cucinelli,Brunello Cucinelli,28,35.1,32.7,1086.68
+marc-jacobs,Marc Jacobs,25,26.1,17.5,127.66
+oribe,Oribe,24,13.1,9.5,12.47
+versace,Versace,23,38.7,39.2,233.77
+new-balance,New Balance,23,37.3,32.9,78.21
+isabel-marant,Isabel Marant,22,17.2,16.6,134.58

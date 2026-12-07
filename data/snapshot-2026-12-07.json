@@ -1,0 +1,330 @@
+{
+  "summary": {
+    "observedAt": "2026-12-07T17:50:00.276Z",
+    "siteDomain": "chexlow",
+    "minStoreCount": 3,
+    "maxSpreadRatioGuard": 4,
+    "analyzedProductCount": 1374,
+    "excludedOutlierCount": 6,
+    "productsWithSpreadCount": 1328,
+    "productsWithSpreadSharePct": 96.7,
+    "distinctMerchantCount": 26,
+    "distinctBrandCount": 245,
+    "averageSpreadPct": 26.6,
+    "medianSpreadPct": 24.6,
+    "averageSavingsUsd": 169.55,
+    "medianSavingsUsd": 79.41
+  },
+  "categories": [
+    {
+      "slug": "womens-clothing",
+      "name": "Women's Clothing",
+      "productCount": 268,
+      "averageSpreadPct": 28.4,
+      "medianSpreadPct": 25.5,
+      "averageSavingsUsd": 254.85,
+      "medianSavingsUsd": 143.06
+    },
+    {
+      "slug": "handbags",
+      "name": "Handbags",
+      "productCount": 156,
+      "averageSpreadPct": 25.1,
+      "medianSpreadPct": 21.3,
+      "averageSavingsUsd": 302.73,
+      "medianSavingsUsd": 189.85
+    },
+    {
+      "slug": "mens-clothing",
+      "name": "Men's Clothing",
+      "productCount": 144,
+      "averageSpreadPct": 30.3,
+      "medianSpreadPct": 30.7,
+      "averageSavingsUsd": 300.11,
+      "medianSavingsUsd": 141.38
+    },
+    {
+      "slug": "fashion",
+      "name": "Fashion",
+      "productCount": 128,
+      "averageSpreadPct": 29.6,
+      "medianSpreadPct": 28.5,
+      "averageSavingsUsd": 213.37,
+      "medianSavingsUsd": 118.64
+    },
+    {
+      "slug": "womens-shoes",
+      "name": "Women's Shoes",
+      "productCount": 128,
+      "averageSpreadPct": 26.9,
+      "medianSpreadPct": 24.8,
+      "averageSavingsUsd": 154.33,
+      "medianSavingsUsd": 108.57
+    },
+    {
+      "slug": "fragrances",
+      "name": "Fragrances",
+      "productCount": 84,
+      "averageSpreadPct": 37.5,
+      "medianSpreadPct": 38.5,
+      "averageSavingsUsd": 69.59,
+      "medianSavingsUsd": 53.64
+    },
+    {
+      "slug": "mens-shoes",
+      "name": "Men's Shoes",
+      "productCount": 67,
+      "averageSpreadPct": 28.2,
+      "medianSpreadPct": 26,
+      "averageSavingsUsd": 115.83,
+      "medianSavingsUsd": 85.41
+    },
+    {
+      "slug": "mens-fragrances",
+      "name": "Men's Fragrances",
+      "productCount": 37,
+      "averageSpreadPct": 43.8,
+      "medianSpreadPct": 47.4,
+      "averageSavingsUsd": 59.21,
+      "medianSavingsUsd": 56.01
+    },
+    {
+      "slug": "moisturizers",
+      "name": "Moisturizers",
+      "productCount": 36,
+      "averageSpreadPct": 12.8,
+      "medianSpreadPct": 8,
+      "averageSavingsUsd": 17.84,
+      "medianSavingsUsd": 8.98
+    },
+    {
+      "slug": "skincare",
+      "name": "Skincare",
+      "productCount": 34,
+      "averageSpreadPct": 15,
+      "medianSpreadPct": 2.6,
+      "averageSavingsUsd": 16.9,
+      "medianSavingsUsd": 4.13
+    }
+  ],
+  "brands": [
+    {
+      "slug": "pinko",
+      "name": "Pinko",
+      "productCount": 98,
+      "averageSpreadPct": 22.4,
+      "medianSpreadPct": 16.6,
+      "averageSavingsUsd": 99.75
+    },
+    {
+      "slug": "adidas",
+      "name": "Adidas",
+      "productCount": 47,
+      "averageSpreadPct": 32.1,
+      "medianSpreadPct": 29.2,
+      "averageSavingsUsd": 22.63
+    },
+    {
+      "slug": "nike",
+      "name": "Nike",
+      "productCount": 39,
+      "averageSpreadPct": 19.5,
+      "medianSpreadPct": 20.2,
+      "averageSavingsUsd": 25.04
+    },
+    {
+      "slug": "golden-goose",
+      "name": "Golden Goose",
+      "productCount": 38,
+      "averageSpreadPct": 32.2,
+      "medianSpreadPct": 28.8,
+      "averageSavingsUsd": 281.41
+    },
+    {
+      "slug": "dolce-gabbana",
+      "name": "Dolce & Gabbana",
+      "productCount": 36,
+      "averageSpreadPct": 36.1,
+      "medianSpreadPct": 41.1,
+      "averageSavingsUsd": 523.16
+    },
+    {
+      "slug": "diesel",
+      "name": "Diesel",
+      "productCount": 34,
+      "averageSpreadPct": 31.7,
+      "medianSpreadPct": 29.3,
+      "averageSavingsUsd": 180.48
+    },
+    {
+      "slug": "brunello-cucinelli",
+      "name": "Brunello Cucinelli",
+      "productCount": 28,
+      "averageSpreadPct": 35.1,
+      "medianSpreadPct": 32.7,
+      "averageSavingsUsd": 1086.68
+    },
+    {
+      "slug": "marc-jacobs",
+      "name": "Marc Jacobs",
+      "productCount": 25,
+      "averageSpreadPct": 26.1,
+      "medianSpreadPct": 17.5,
+      "averageSavingsUsd": 127.66
+    },
+    {
+      "slug": "oribe",
+      "name": "Oribe",
+      "productCount": 24,
+      "averageSpreadPct": 13.1,
+      "medianSpreadPct": 9.5,
+      "averageSavingsUsd": 12.47
+    },
+    {
+      "slug": "versace",
+      "name": "Versace",
+      "productCount": 23,
+      "averageSpreadPct": 38.7,
+      "medianSpreadPct": 39.2,
+      "averageSavingsUsd": 233.77
+    },
+    {
+      "slug": "new-balance",
+      "name": "New Balance",
+      "productCount": 23,
+      "averageSpreadPct": 37.3,
+      "medianSpreadPct": 32.9,
+      "averageSavingsUsd": 78.21
+    },
+    {
+      "slug": "isabel-marant",
+      "name": "Isabel Marant",
+      "productCount": 22,
+      "averageSpreadPct": 17.2,
+      "medianSpreadPct": 16.6,
+      "averageSavingsUsd": 134.58
+    }
+  ],
+  "featuredExamples": [
+    {
+      "slug": "versace-versace-pour-homme-dylan-blue-eau-de-toilette-34-oz-w1b",
+      "categorySlug": "fragrances",
+      "categoryName": "Fragrances",
+      "name": "Versace Pour Dylan Blue Eau de Toilette",
+      "brandName": "Versace",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/95ba3c9c-b9e1-41dd-b4c0-fb2b90bb043e.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 54.98,
+      "highestStorePriceUsd": 123.25,
+      "savingsUsd": 68.27,
+      "spreadPct": 55.4,
+      "lowestMerchantName": "Sam's Club",
+      "highestMerchantName": "Bloomingdales Australia"
+    },
+    {
+      "slug": "pinko-pinko-sac-love-classic-puff-classic-hx5",
+      "categorySlug": "handbags",
+      "categoryName": "Handbags",
+      "name": "Pinko Love Classic Puff Classic Bag",
+      "brandName": "Pinko",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/06/bb091489-c3bd-4e16-81cf-2d77223f40f0.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 297.57,
+      "highestStorePriceUsd": 543.32,
+      "savingsUsd": 245.75,
+      "spreadPct": 45.2,
+      "lowestMerchantName": "Pinko",
+      "highestMerchantName": "Bloomingdales Australia"
+    },
+    {
+      "slug": "incotex-incotex-belt-loop-pocket-trousers-5w3",
+      "categorySlug": "mens-clothing",
+      "categoryName": "Men's Clothing",
+      "name": "Incotex Belt-loop Pocket Trousers",
+      "brandName": "Incotex",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/7398433d-905d-457e-862b-b9d4a5dc2328.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 171.36,
+      "highestStorePriceUsd": 464,
+      "savingsUsd": 292.64,
+      "spreadPct": 63.1,
+      "lowestMerchantName": "Giglio.com",
+      "highestMerchantName": "Rboutique"
+    },
+    {
+      "slug": "givenchy-givenchy-gentleman-society-eau-de-parfum-extreme-33-oz-f5d",
+      "categorySlug": "mens-fragrances",
+      "categoryName": "Men's Fragrances",
+      "name": "Givenchy Gentleman Society Eau de Parfum Extreme",
+      "brandName": "Givenchy",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/dd673896-110f-4563-be18-c24be086b6cd.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 85.99,
+      "highestStorePriceUsd": 224.57,
+      "savingsUsd": 138.58,
+      "spreadPct": 61.7,
+      "lowestMerchantName": "Zulily",
+      "highestMerchantName": "MyBeauty.Boutique"
+    },
+    {
+      "slug": "new-balance-new-balance-mens-abzorb-2000-casual-shoes-in-silver-metallicfaded-black-size-75-hak",
+      "categorySlug": "mens-shoes",
+      "categoryName": "Men's Shoes",
+      "name": "New Balance ABZORB 2000 Casual Shoes in Silver Metallic/Faded Black",
+      "brandName": "New Balance",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/037c7a1a-1195-4356-b29f-ffe5fc2e99a4.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 70,
+      "highestStorePriceUsd": 182.4,
+      "savingsUsd": 112.4,
+      "spreadPct": 61.6,
+      "lowestMerchantName": "Finish Line",
+      "highestMerchantName": "Drestige US"
+    },
+    {
+      "slug": "golden-goose-golden-goose-jeans-woman-color-blue-gwp02353p00260750100-gmg",
+      "categorySlug": "mens-clothing",
+      "categoryName": "Men's Clothing",
+      "name": "Golden Goose Blue Jeans",
+      "brandName": "Golden Goose",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/08/7799e2fb-0c30-4d6d-a5dc-74858879c8a1.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 229.4,
+      "highestStorePriceUsd": 584.18,
+      "savingsUsd": 354.78,
+      "spreadPct": 60.7,
+      "lowestMerchantName": "Spinnaker Boutique",
+      "highestMerchantName": "Giglio.com"
+    },
+    {
+      "slug": "split-019d4e12-speedcat-1775998588440",
+      "categorySlug": "womens-shoes",
+      "categoryName": "Women's Shoes",
+      "name": "Puma Speedcat OG Casual Shoes",
+      "brandName": "Puma",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/e6a153bd-54c1-4ca1-a9a5-91505674131c.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 85.99,
+      "highestStorePriceUsd": 198.4,
+      "savingsUsd": 112.41,
+      "spreadPct": 56.7,
+      "lowestMerchantName": "Zulily",
+      "highestMerchantName": "Drestige US"
+    },
+    {
+      "slug": "tom-ford-tom-ford-vanilla-sex-eau-de-parfum-17-oz-87b",
+      "categorySlug": "fragrances",
+      "categoryName": "Fragrances",
+      "name": "Tom Ford Vanilla Sex Eau de Parfum",
+      "brandName": "Tom Ford",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/61b73e6b-aed8-44dd-a58a-84ddc4c6fedc.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 308.12,
+      "highestStorePriceUsd": 665.95,
+      "savingsUsd": 357.83,
+      "spreadPct": 53.7,
+      "lowestMerchantName": "Bloomingdales Australia",
+      "highestMerchantName": "MyBeauty.Boutique"
+    }
+  ]
+}
