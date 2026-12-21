@@ -1,11 +1,11 @@
 slug,name,product_count,average_spread_pct,median_spread_pct,average_savings_usd,median_savings_usd
-womens-clothing,Women's Clothing,246,28.6,27.4,238.05,143.45
-handbags,Handbags,144,25.2,21.9,301.66,190.62
-mens-clothing,Men's Clothing,134,29.8,31.5,287.66,142.3
-fashion,Fashion,129,29,28.4,200.69,106.69
-womens-shoes,Women's Shoes,119,26.7,24.7,155.48,106.6
-fragrances,Fragrances,94,36.6,38.2,80.69,52.81
-mens-shoes,Men's Shoes,63,28.7,26,117.68,89.54
-mens-fragrances,Men's Fragrances,49,42.2,46.7,58.32,56.01
-moisturizers,Moisturizers,44,7.7,2.6,9.31,4.02
-skincare,Skincare,42,9.6,1.8,12.23,2.11
+womens-clothing,Women's Clothing,251,25,22.2,211.52,108.97
+handbags,Handbags,145,22.4,22.7,247.63,149.45
+mens-clothing,Men's Clothing,130,25.3,25.3,185.59,102.39
+fashion,Fashion,128,25.3,24.9,156.34,86.79
+womens-shoes,Women's Shoes,112,25.4,24.8,135.43,100.39
+fragrances,Fragrances,108,37.1,38.7,76.7,56.48
+mens-shoes,Men's Shoes,57,27.1,25,106.59,80.74
+mens-fragrances,Men's Fragrances,56,41,41,56.08,58.42
+womens-fragrances,Women's Fragrances,45,38.9,42.2,61.58,58.54
+moisturizers,Moisturizers,45,9.2,5.1,10.58,6.05

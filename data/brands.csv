@@ -1,13 +1,13 @@
 slug,name,product_count,average_spread_pct,median_spread_pct,average_savings_usd
-pinko,Pinko,76,21.9,16.5,98.32
-nike,Nike,47,18.4,19.8,24.53
-adidas,Adidas,45,40.6,40,30.9
-golden-goose,Golden Goose,33,32.6,30.4,300.02
-dolce-gabbana,Dolce & Gabbana,32,35.7,41.1,498.95
-diesel,Diesel,28,31.2,29.4,177.91
-brunello-cucinelli,Brunello Cucinelli,26,36.3,32.7,960.28
-dermalogica,Dermalogica,26,11.5,12.3,7.46
-marc-jacobs,Marc Jacobs,25,28.1,23,132.81
-oribe,Oribe,25,9.9,1.8,10.24
-isabel-marant,Isabel Marant,23,17.5,16.5,135.63
-versace,Versace,22,38.1,38.9,228.39
+pinko,Pinko,78,22.2,19.2,87.38
+nike,Nike,46,17.1,15.2,21.82
+dolce-gabbana,Dolce & Gabbana,39,31,29.5,336.3
+adidas,Adidas,38,39.4,36.4,26.37
+golden-goose,Golden Goose,31,29.6,27.4,244.54
+diesel,Diesel,29,27.1,25.9,147.19
+dermalogica,Dermalogica,27,11.5,11.5,7.21
+brunello-cucinelli,Brunello Cucinelli,26,34.4,32.7,904.64
+versace,Versace,26,33.6,30.4,176.35
+isabel-marant,Isabel Marant,26,15,16.3,115.29
+oribe,Oribe,26,9.5,0.8,9.78
+marc-jacobs,Marc Jacobs,22,21.8,21.5,95.75
