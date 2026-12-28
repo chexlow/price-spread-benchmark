@@ -1,0 +1,330 @@
+{
+  "summary": {
+    "observedAt": "2026-12-28T15:10:00.248Z",
+    "siteDomain": "chexlow",
+    "minStoreCount": 3,
+    "maxSpreadRatioGuard": 4,
+    "analyzedProductCount": 1195,
+    "excludedOutlierCount": 4,
+    "productsWithSpreadCount": 1104,
+    "productsWithSpreadSharePct": 92.4,
+    "distinctMerchantCount": 26,
+    "distinctBrandCount": 212,
+    "averageSpreadPct": 22.2,
+    "medianSpreadPct": 20.4,
+    "averageSavingsUsd": 134.73,
+    "medianSavingsUsd": 71.99
+  },
+  "categories": [
+    {
+      "slug": "womens-clothing",
+      "name": "Women's Clothing",
+      "productCount": 231,
+      "averageSpreadPct": 25,
+      "medianSpreadPct": 24.8,
+      "averageSavingsUsd": 216.6,
+      "medianSavingsUsd": 103.42
+    },
+    {
+      "slug": "handbags",
+      "name": "Handbags",
+      "productCount": 136,
+      "averageSpreadPct": 22.5,
+      "medianSpreadPct": 22.5,
+      "averageSavingsUsd": 253.57,
+      "medianSavingsUsd": 163.83
+    },
+    {
+      "slug": "mens-clothing",
+      "name": "Men's Clothing",
+      "productCount": 132,
+      "averageSpreadPct": 25,
+      "medianSpreadPct": 23.8,
+      "averageSavingsUsd": 179.93,
+      "medianSavingsUsd": 98.73
+    },
+    {
+      "slug": "fashion",
+      "name": "Fashion",
+      "productCount": 131,
+      "averageSpreadPct": 23.6,
+      "medianSpreadPct": 21.8,
+      "averageSavingsUsd": 150.4,
+      "medianSavingsUsd": 83.45
+    },
+    {
+      "slug": "womens-shoes",
+      "name": "Women's Shoes",
+      "productCount": 102,
+      "averageSpreadPct": 26.4,
+      "medianSpreadPct": 27,
+      "averageSavingsUsd": 138.37,
+      "medianSavingsUsd": 111.24
+    },
+    {
+      "slug": "mens-shoes",
+      "name": "Men's Shoes",
+      "productCount": 51,
+      "averageSpreadPct": 29.5,
+      "medianSpreadPct": 26.4,
+      "averageSavingsUsd": 112.26,
+      "medianSavingsUsd": 99.12
+    },
+    {
+      "slug": "fragrances",
+      "name": "Fragrances",
+      "productCount": 45,
+      "averageSpreadPct": 35.3,
+      "medianSpreadPct": 38.6,
+      "averageSavingsUsd": 99.53,
+      "medianSavingsUsd": 72.64
+    },
+    {
+      "slug": "moisturizers",
+      "name": "Moisturizers",
+      "productCount": 43,
+      "averageSpreadPct": 7.7,
+      "medianSpreadPct": 2.6,
+      "averageSavingsUsd": 10.85,
+      "medianSavingsUsd": 6.25
+    },
+    {
+      "slug": "skincare",
+      "name": "Skincare",
+      "productCount": 42,
+      "averageSpreadPct": 7.3,
+      "medianSpreadPct": 1.5,
+      "averageSavingsUsd": 8.41,
+      "medianSavingsUsd": 1.44
+    },
+    {
+      "slug": "foundations",
+      "name": "Foundations",
+      "productCount": 25,
+      "averageSpreadPct": 14.5,
+      "medianSpreadPct": 7.7,
+      "averageSavingsUsd": 7.11,
+      "medianSavingsUsd": 3.88
+    }
+  ],
+  "brands": [
+    {
+      "slug": "pinko",
+      "name": "Pinko",
+      "productCount": 65,
+      "averageSpreadPct": 21.3,
+      "medianSpreadPct": 22.3,
+      "averageSavingsUsd": 89.02
+    },
+    {
+      "slug": "nike",
+      "name": "Nike",
+      "productCount": 55,
+      "averageSpreadPct": 17.7,
+      "medianSpreadPct": 15.7,
+      "averageSavingsUsd": 19.42
+    },
+    {
+      "slug": "adidas",
+      "name": "Adidas",
+      "productCount": 38,
+      "averageSpreadPct": 37,
+      "medianSpreadPct": 34.8,
+      "averageSavingsUsd": 25.14
+    },
+    {
+      "slug": "dolce-gabbana",
+      "name": "Dolce & Gabbana",
+      "productCount": 31,
+      "averageSpreadPct": 30.2,
+      "medianSpreadPct": 29.4,
+      "averageSavingsUsd": 416.19
+    },
+    {
+      "slug": "golden-goose",
+      "name": "Golden Goose",
+      "productCount": 31,
+      "averageSpreadPct": 29.5,
+      "medianSpreadPct": 25.6,
+      "averageSavingsUsd": 239.34
+    },
+    {
+      "slug": "diesel",
+      "name": "Diesel",
+      "productCount": 30,
+      "averageSpreadPct": 26.9,
+      "medianSpreadPct": 23.9,
+      "averageSavingsUsd": 144.8
+    },
+    {
+      "slug": "dermalogica",
+      "name": "Dermalogica",
+      "productCount": 26,
+      "averageSpreadPct": 13.7,
+      "medianSpreadPct": 14.1,
+      "averageSavingsUsd": 9.71
+    },
+    {
+      "slug": "isabel-marant",
+      "name": "Isabel Marant",
+      "productCount": 25,
+      "averageSpreadPct": 15.4,
+      "medianSpreadPct": 16.3,
+      "averageSavingsUsd": 117.46
+    },
+    {
+      "slug": "oribe",
+      "name": "Oribe",
+      "productCount": 25,
+      "averageSpreadPct": 9.4,
+      "medianSpreadPct": 1.5,
+      "averageSavingsUsd": 9.92
+    },
+    {
+      "slug": "brunello-cucinelli",
+      "name": "Brunello Cucinelli",
+      "productCount": 23,
+      "averageSpreadPct": 32.6,
+      "medianSpreadPct": 32.5,
+      "averageSavingsUsd": 937.88
+    },
+    {
+      "slug": "sisley-paris",
+      "name": "Sisley Paris",
+      "productCount": 23,
+      "averageSpreadPct": 2.5,
+      "medianSpreadPct": 2.3,
+      "averageSavingsUsd": 4.02
+    },
+    {
+      "slug": "marc-jacobs",
+      "name": "Marc Jacobs",
+      "productCount": 22,
+      "averageSpreadPct": 24.1,
+      "medianSpreadPct": 26,
+      "averageSavingsUsd": 105.5
+    }
+  ],
+  "featuredExamples": [
+    {
+      "slug": "dolce-gabbana-big-my-sicily-bag-hul",
+      "categorySlug": "handbags",
+      "categoryName": "Handbags",
+      "name": "DOLCE & GABBANA My Sicily Handbag",
+      "brandName": "Dolce & Gabbana",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/ca66584d-481b-4245-86de-3f04471a9131.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 1943,
+      "highestStorePriceUsd": 3076,
+      "savingsUsd": 1133,
+      "spreadPct": 36.8,
+      "lowestMerchantName": "Rboutique",
+      "highestMerchantName": "Eraldo"
+    },
+    {
+      "slug": "split-019d4ce1-10719834-1776001633747",
+      "categorySlug": "luggage",
+      "categoryName": "Luggage",
+      "name": "Jacquemus Le Turismo Grained Leather Shoulder Bag",
+      "brandName": "Jacquemus",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/33f25d4f-d86c-4b60-beb3-9851afea4306.webp",
+      "storeCount": 5,
+      "lowestStorePriceUsd": 1081,
+      "highestStorePriceUsd": 1518.53,
+      "savingsUsd": 437.53,
+      "spreadPct": 28.8,
+      "lowestMerchantName": "Rboutique",
+      "highestMerchantName": "Giglio.com"
+    },
+    {
+      "slug": "lemaire-lemaire-five-pockets-twisted-jeans-4h2",
+      "categorySlug": "womens-clothing",
+      "categoryName": "Women's Clothing",
+      "name": "Lemaire Five Pockets Twisted Jeans",
+      "brandName": "Lemaire",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/61eb29a7-644a-4602-8dc4-c016365b7494.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 344.63,
+      "highestStorePriceUsd": 780,
+      "savingsUsd": 435.37,
+      "spreadPct": 55.8,
+      "lowestMerchantName": "Giglio.com",
+      "highestMerchantName": "Eraldo"
+    },
+    {
+      "slug": "golden-goose-golden-goose-jeans-woman-color-blue-gwp02353p00260750100-gmg",
+      "categorySlug": "mens-clothing",
+      "categoryName": "Men's Clothing",
+      "name": "Golden Goose Blue Jeans",
+      "brandName": "Golden Goose",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/08/7799e2fb-0c30-4d6d-a5dc-74858879c8a1.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 226.8,
+      "highestStorePriceUsd": 481.42,
+      "savingsUsd": 254.62,
+      "spreadPct": 52.9,
+      "lowestMerchantName": "Spinnaker Boutique",
+      "highestMerchantName": "TheBS"
+    },
+    {
+      "slug": "drumohr-drumohr-turtle-neck-imb",
+      "categorySlug": "mens-clothing",
+      "categoryName": "Men's Clothing",
+      "name": "Drumohr Pull Col Roul\u00e9 - Marron",
+      "brandName": "Drumohr",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/07/699b93f3-d407-494a-a66a-5a98af14d514.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 169.03,
+      "highestStorePriceUsd": 358.39,
+      "savingsUsd": 189.36,
+      "spreadPct": 52.8,
+      "lowestMerchantName": "Spinnaker Boutique",
+      "highestMerchantName": "TheBS"
+    },
+    {
+      "slug": "brunello-cucinelli-brunello-cucinelli-suit-type-jacket-n5g",
+      "categorySlug": "womens-clothing",
+      "categoryName": "Women's Clothing",
+      "name": "Brunello Cucinelli Suit-Type Jacket",
+      "brandName": "Brunello Cucinelli",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/06/87e28364-2634-4b53-b8f1-178861d26ee0.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 2360.04,
+      "highestStorePriceUsd": 4987.17,
+      "savingsUsd": 2627.14,
+      "spreadPct": 52.7,
+      "lowestMerchantName": "Spinnaker Boutique",
+      "highestMerchantName": "Giglio.com"
+    },
+    {
+      "slug": "asics-asics-gel-kayano-14-lace-up-sneakers-h3l",
+      "categorySlug": "running-shoes",
+      "categoryName": "Running Shoes",
+      "name": "Asics GEL-Kayano 14 Running Shoes",
+      "brandName": "Asics",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/04/027fc9fd-6ddb-402f-a024-8c2f55e1fc4e.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 160,
+      "highestStorePriceUsd": 299,
+      "savingsUsd": 139,
+      "spreadPct": 46.5,
+      "lowestMerchantName": "Finish Line",
+      "highestMerchantName": "Drestige US"
+    },
+    {
+      "slug": "pinko-pinko-sac-love-classic-puff-classic-hx5",
+      "categorySlug": "handbags",
+      "categoryName": "Handbags",
+      "name": "Pinko Love Classic Puff Classic Bag",
+      "brandName": "Pinko",
+      "imageUrl": "https://cdn.chexlow.com/images/optimized/2026/06/bb091489-c3bd-4e16-81cf-2d77223f40f0.webp",
+      "storeCount": 4,
+      "lowestStorePriceUsd": 288.04,
+      "highestStorePriceUsd": 537.28,
+      "savingsUsd": 249.24,
+      "spreadPct": 46.4,
+      "lowestMerchantName": "Giglio.com",
+      "highestMerchantName": "Bloomingdales Australia"
+    }
+  ]
+}

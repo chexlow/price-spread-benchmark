@@ -8,49 +8,49 @@ Open aggregated pricing benchmark measuring how much identical fashion, beauty, 
 - **Developer docs, OpenAPI & Remote MCP**: https://chexlow.com/developers (`https://chexlow.com/openapi.json`, `https://chexlow.com/mcp`)
 
 <!-- SNAPSHOT_START -->
-## Snapshot Summary (`2026-12-21T13:50:00.277Z`)
+## Snapshot Summary (`2026-12-28T15:10:00.248Z`)
 
 | Metric | Value |
 |---|---|
-| Products analyzed (`store_count >= 3`) | **1,384** |
+| Products analyzed (`store_count >= 3`) | **1,195** |
 | Outliers excluded (`highest / lowest > 4x`) | **4** |
-| Products with cross-store spread | **1,278 (92.3%)** |
+| Products with cross-store spread | **1,104 (92.4%)** |
 | Distinct verified merchants | **26** |
-| Distinct brands | **250** |
-| Median price spread | **22.2% ($64.97 USD)** |
-| Average price spread | **24.4% ($127.29 USD)** |
+| Distinct brands | **212** |
+| Median price spread | **20.4% ($71.99 USD)** |
+| Average price spread | **22.2% ($134.73 USD)** |
 
 ## Category Breakdown (Top 10 by Product Count)
 
 | Category | Products | Average Spread | Median Spread | Median Savings (USD) |
 |---|---:|---:|---:|---:|
-| Women's Clothing | 251 | 25.0% | **22.2%** | $108.97 |
-| Handbags | 145 | 22.4% | **22.7%** | $149.45 |
-| Men's Clothing | 130 | 25.3% | **25.3%** | $102.39 |
-| Fashion | 128 | 25.3% | **24.9%** | $86.79 |
-| Women's Shoes | 112 | 25.4% | **24.8%** | $100.39 |
-| Fragrances | 108 | 37.1% | **38.7%** | $56.48 |
-| Men's Shoes | 57 | 27.1% | **25.0%** | $80.74 |
-| Men's Fragrances | 56 | 41.0% | **41.0%** | $58.42 |
-| Women's Fragrances | 45 | 38.9% | **42.2%** | $58.54 |
-| Moisturizers | 45 | 9.2% | **5.1%** | $6.05 |
+| Women's Clothing | 231 | 25.0% | **24.8%** | $103.42 |
+| Handbags | 136 | 22.5% | **22.5%** | $163.83 |
+| Men's Clothing | 132 | 25.0% | **23.8%** | $98.73 |
+| Fashion | 131 | 23.6% | **21.8%** | $83.45 |
+| Women's Shoes | 102 | 26.4% | **27.0%** | $111.24 |
+| Men's Shoes | 51 | 29.5% | **26.4%** | $99.12 |
+| Fragrances | 45 | 35.3% | **38.6%** | $72.64 |
+| Moisturizers | 43 | 7.7% | **2.6%** | $6.25 |
+| Skincare | 42 | 7.3% | **1.5%** | $1.44 |
+| Foundations | 25 | 14.5% | **7.7%** | $3.88 |
 
 ## Brand Highlights
 
 | Brand | Products | Average Spread | Median Spread | Average Savings (USD) |
 |---|---:|---:|---:|---:|
-| Pinko | 78 | 22.2% | 19.2% | $87.38 |
-| Nike | 46 | 17.1% | 15.2% | $21.82 |
-| Dolce & Gabbana | 39 | 31.0% | 29.5% | $336.30 |
-| Adidas | 38 | 39.4% | 36.4% | $26.37 |
-| Golden Goose | 31 | 29.6% | 27.4% | $244.54 |
-| Diesel | 29 | 27.1% | 25.9% | $147.19 |
-| Dermalogica | 27 | 11.5% | 11.5% | $7.21 |
-| Brunello Cucinelli | 26 | 34.4% | 32.7% | $904.64 |
-| Versace | 26 | 33.6% | 30.4% | $176.35 |
-| Isabel Marant | 26 | 15.0% | 16.3% | $115.29 |
-| Oribe | 26 | 9.5% | 0.8% | $9.78 |
-| Marc Jacobs | 22 | 21.8% | 21.5% | $95.75 |
+| Pinko | 65 | 21.3% | 22.3% | $89.02 |
+| Nike | 55 | 17.7% | 15.7% | $19.42 |
+| Adidas | 38 | 37.0% | 34.8% | $25.14 |
+| Dolce & Gabbana | 31 | 30.2% | 29.4% | $416.19 |
+| Golden Goose | 31 | 29.5% | 25.6% | $239.34 |
+| Diesel | 30 | 26.9% | 23.9% | $144.80 |
+| Dermalogica | 26 | 13.7% | 14.1% | $9.71 |
+| Isabel Marant | 25 | 15.4% | 16.3% | $117.46 |
+| Oribe | 25 | 9.4% | 1.5% | $9.92 |
+| Brunello Cucinelli | 23 | 32.6% | 32.5% | $937.88 |
+| Sisley Paris | 23 | 2.5% | 2.3% | $4.02 |
+| Marc Jacobs | 22 | 24.1% | 26.0% | $105.50 |
 <!-- SNAPSHOT_END -->
 
 ## Methodology
